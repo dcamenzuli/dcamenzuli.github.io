@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DC's WoW Forever Companion</title>
+<meta name="description" content="Download links, setup steps and troubleshooting for DC's WoW Forever Companion apps and host.">
+<link rel="icon" type="image/png" href="assets/brand/companion-icon.png">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/ui.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="topnav">
+  <div class="topnav-inner">
+    <a class="topnav-brand" href="#top">DC's WoW Forever Companion</a>
+    <a class="topnav-link" href="#downloads">Downloads</a>
+    <a class="topnav-link" href="#setup">Setup</a>
+    <a class="topnav-link" href="#troubleshooting">Troubleshooting</a>
+    <a class="topnav-link" href="#repos">Repos</a>
+  </div>
+</header>
+
+<main id="top" class="wrap site-main">
+  <section class="hero">
+    <div class="wc-keep hero-frame">
+      <span class="wc-plaque">World of Warcraft · Forever</span>
+      <div class="hero-body">
+        <img class="logo" src="assets/brand/supple-forever-logo.png" alt="Supple Companion Forever">
+        <div class="hero-copy">
+          <p class="eyebrow">DC's companion tools for WoW: Forever</p>
+          <h1>DC's WoW Forever Companion</h1>
+          <p class="lede">
+            A set of Windows and Android tools for World of Warcraft: Forever. Browse every race and class,
+            plan characters and talents, track professions and share one character list across the house.
+          </p>
+          <div class="wc-divider"></div>
+          <div class="hero-actions">
+            <a class="wc-button" href="#downloads"><span>Download the apps</span> <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="wc-key" href="#setup">Setup guide</a>
+            <a class="wc-key" href="#troubleshooting">Fix a connection problem</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="downloads" class="site-section" aria-labelledby="downloads-h">
+    <div class="sec-head">
+      <h2 class="h-gold" id="downloads-h">Downloads</h2>
+      <p>Direct links to the current release files. Version badges update from GitHub releases when the page loads.</p>
+    </div>
+
+    <div class="download-grid">
+      <article class="download-card wc-panel">
+        <div class="card-top">
+          <h3>Supple Companion</h3>
+          <span class="badge" data-repo-version="SuppleCompanion">v0.3.2</span>
+        </div>
+        <p class="card-sub">Windows desktop · local data</p>
+        <p class="card-text">The portable Windows app. Characters live in an app-data folder next to the executable. No host or network setup is needed.</p>
+        <ul class="facts">
+          <li>Windows 10 or 11</li>
+          <li>Races, planner, talents, professions and notes</li>
+          <li>Stores data in app-data\companion-data.json</li>
+        </ul>
+        <div class="card-actions">
+          <a class="wc-button" data-latest-asset="SuppleCompanion" data-asset-name="Supple.Companion.exe"
+             href="https://github.com/dcamenzuli/SuppleCompanion/releases/latest/download/Supple.Companion.exe">
+            <span>Download Supple Companion.exe</span>
+          </a>
+          <a class="text-link" href="https://github.com/dcamenzuli/SuppleCompanion/releases/latest">Release notes</a>
+        </div>
+      </article>
+
+      <article class="download-card wc-panel">
+        <div class="card-top">
+          <h3>HostSuppleCompanion</h3>
+          <span class="badge" data-repo-version="HostSuppleCompanion">v0.2.2</span>
+        </div>
+        <p class="card-sub">Windows host · always-on PC</p>
+        <p class="card-text">The service that keeps the shared character file on your local network. Run it on one Windows PC that stays on.</p>
+        <ul class="facts">
+          <li>Runs as a Windows service</li>
+          <li>Creates the token and connection.txt</li>
+          <li>Opens TCP port 47832 on private networks</li>
+        </ul>
+        <div class="card-actions">
+          <a class="wc-button" data-latest-asset="HostSuppleCompanion"
+             data-asset-prefix="HostSuppleCompanion-Setup-" data-asset-suffix=".exe"
+             href="https://github.com/dcamenzuli/HostSuppleCompanion/releases/v0.2.2/download/HostSuppleCompanion-Setup-0.2.2.exe">
+            <span>Download host installer</span>
+          </a>
+          <a class="text-link" href="https://github.com/dcamenzuli/HostSuppleCompanion/releases/latest">Release notes</a>
+        </div>
+      </article>
+
+      <article class="download-card wc-panel">
+        <div class="card-top">
+          <h3>Remote Supple Companion</h3>
+          <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.3.0</span>
+        </div>
+        <p class="card-sub">Windows client · shared data</p>
+        <p class="card-text">The Windows app that connects to HostSuppleCompanion. It keeps a local cache so edits still save when the host is offline.</p>
+        <ul class="facts">
+          <li>Host Connection panel</li>
+          <li>Upload App-Data from an existing app-data folder</li>
+          <li>Syncs by revision with timestamp merges</li>
+        </ul>
+        <div class="card-actions">
+          <a class="wc-button" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.exe"
+             href="https://github.com/dcamenzuli/RemoteSuppleCompanion/releases/latest/download/Remote.Supple.Companion.exe">
+            <span>Download Remote exe</span>
+          </a>
+          <a class="text-link" href="https://github.com/dcamenzuli/RemoteSuppleCompanion/releases/latest">Release notes</a>
+        </div>
+      </article>
+
+      <article class="download-card wc-panel">
+        <div class="card-top">
+          <h3>Remote Supple Companion</h3>
+          <span class="badge" data-repo-version="RemoteSuppleCompanion">v0.3.0</span>
+        </div>
+        <p class="card-sub">Android · shared data</p>
+        <p class="card-text">The Android client for the same host. Android 17 asks for nearby devices permission on first launch so it can reach your local network.</p>
+        <ul class="facts">
+          <li>Android 7 and newer</li>
+          <li>Package gg.wowforever.companion.remote</li>
+          <li>Sideload the signed APK</li>
+        </ul>
+        <div class="card-actions">
+          <a class="wc-button" data-latest-asset="RemoteSuppleCompanion" data-asset-name="Remote.Supple.Companion.apk"
+             href="https://github.com/dcamenzuli/RemoteSuppleCompanion/releases/latest/download/Remote.Supple.Companion.apk">
+            <span>Download Android APK</span>
+          </a>
+          <a class="text-link" href="https://github.com/dcamenzuli/RemoteSuppleCompanion/releases/latest">Release notes</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="site-section" aria-labelledby="which-h">
+    <div class="sec-head">
+      <h2 class="h-gold" id="which-h">Which download do I need?</h2>
+    </div>
+    <div class="guide-grid">
+      <article class="guide-card wc-well">
+        <h3>One Windows PC</h3>
+        <p>Download <b>Supple Companion</b>. Put the exe in a folder you like and run it. The app creates <code>app-data</code> beside it.</p>
+      </article>
+      <article class="guide-card wc-well">
+        <h3>Share between devices</h3>
+        <p>Install <b>HostSuppleCompanion</b> on a Windows PC that stays on. Install <b>Remote Supple Companion</b> on the other Windows PCs and Android phones.</p>
+      </article>
+      <article class="guide-card wc-well">
+        <h3>Move existing data</h3>
+        <p>In Remote Supple Companion open <b>Host Connection</b>, pick <code>app-data\companion-data.json</code> from the old install and press <b>Upload App-Data</b>.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="setup" class="site-section" aria-labelledby="setup-h">
+    <div class="wc-keep">
+      <span class="wc-plaque">Setup</span>
+      <div class="frame-body setup-body">
+        <div class="setup-grid">
+          <div class="setup-col">
+            <h3><span class="step-num">1</span> Install the host</h3>
+            <p>On the Windows PC that stays on, run the host installer as administrator. Setup installs the service, opens firewall port 47832, creates a token and starts the service.</p>
+            <p>Open the connection details file and leave it handy:</p>
+            <pre><code>C:\ProgramData\SuppleCompanionHost\connection.txt</code></pre>
+            <p>The file lists a LAN URL such as <code>http://192.168.50.50:47832</code> and a Token. Use the LAN URL, not the <code>127.0.0.1</code> local line, for other devices.</p>
+          </div>
+
+          <div class="setup-col">
+            <h3><span class="step-num">2</span> Connect a client</h3>
+            <p>Open Remote Supple Companion on Windows or Android and find the <b>Host Connection</b> section on the home page.</p>
+            <ol>
+              <li>Enter the host URL from <code>connection.txt</code>.</li>
+              <li>Enter the Token.</li>
+              <li>Press <b>Test Connection</b>, then <b>Save and Sync</b>.</li>
+            </ol>
+            <p>Changes save to a local cache first and sync when the host is reachable. Press <b>Sync Now</b> to force a sync.</p>
+          </div>
+
+          <div class="setup-col">
+            <h3><span class="step-num">3</span> Bring over old characters</h3>
+            <p>To seed the host from an existing Supple Companion install, choose <code>app-data\companion-data.json</code> in <b>Upload App-Data</b> and upload it.</p>
+            <p>If the old install is older than version <code>0.3.0</code>, open the old folder once with Supple Companion <code>0.3.2</code> so the old browser storage is moved into <code>companion-data.json</code> first.</p>
+            <p>The host keeps its data at <code>C:\ProgramData\SuppleCompanionHost\companion-data.json</code>. Uninstalling the host keeps this file.</p>
+          </div>
+        </div>
+
+        <div class="android-note wc-well">
+          <h3>Android first launch</h3>
+          <p>Allow installs from the browser or file manager, install the APK, then allow the nearby devices prompt on Android 17. That prompt is the local network permission the app needs to reach the host. On older Android versions no local network prompt appears.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="troubleshooting" class="site-section" aria-labelledby="trouble-h">
+    <div class="sec-head">
+      <h2 class="h-gold" id="trouble-h">Troubleshooting</h2>
+      <p>Start with the host checker script on the host PC.</p>
+    </div>
+
+    <div class="trouble-grid">
+      <details class="trouble wc-panel" open>
+        <summary>Run Host_Checker.ps1</summary>
+        <div class="trouble-body">
+          <p>The host installer puts a checker script in the install folder. Run it from an administrator PowerShell on the host:</p>
+          <pre><code>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Program Files\Supple Companion Host\Host_Checker.ps1"</code></pre>
+          <p>From another PC, pass the host URL and token:</p>
+          <pre><code>powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Host_Checker.ps1 -HostUrl "http://192.168.50.50:47832" -Token "YOUR_TOKEN"</code></pre>
+          <p>It checks config, LAN address, Windows service, port listener, firewall rule, health and API endpoints, then prints a numbered fix list.</p>
+        </div>
+      </details>
+
+      <details class="trouble wc-panel">
+        <summary>Host service is not running</summary>
+        <div class="trouble-body">
+          <p>Check the service state and read the host log:</p>
+          <pre><code>sc.exe query SuppleCompanionHost
+Get-Content C:\ProgramData\SuppleCompanionHost\host.log -Tail 30</code></pre>
+          <p>If the service is missing, run the HostSuppleCompanion installer again as administrator. Early installers showed <code>Open Service Failed</code> or failed to register the service. Update to host version 0.2.2 or newer.</p>
+          <p>Older versions also wrote <code>127.0.0.1</code> instead of the LAN address. Version 0.2.2 and newer list the private network address in <code>connection.txt</code>.</p>
+        </div>
+      </details>
+
+      <details class="trouble wc-panel">
+        <summary>Cannot connect from another device</summary>
+        <div class="trouble-body">
+          <p>Check these in order:</p>
+          <ul>
+            <li>Use the LAN URL from <code>connection.txt</code>, for example <code>http://192.168.50.50:47832</code>.</li>
+            <li>Open <code>http://HOST-IP:47832/health</code> in the other device's browser. It should return JSON with <code>"ok":true</code>.</li>
+            <li>On the host, check the firewall rule named <code>Supple Companion Host</code> exists and allows TCP 47832 on private networks.</li>
+            <li>Set the active Windows network profile to Private, not Public.</li>
+            <li>Both devices must be on the same local network and not on an isolated guest Wi-Fi.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="trouble wc-panel">
+        <summary>PowerShell reports scripts are disabled or not signed</summary>
+        <div class="trouble-body">
+          <p>Run the script with a one-command bypass:</p>
+          <pre><code>powershell.exe -NoProfile -ExecutionPolicy Bypass -File "C:\Program Files\Supple Companion Host\Host_Checker.ps1"</code></pre>
+          <p>If you set the user policy to RemoteSigned, a downloaded copy may still be blocked by Mark of the Web. Clear it with:</p>
+          <pre><code>Unblock-File -Path "C:\Program Files\Supple Companion Host\Host_Checker.ps1"</code></pre>
+        </div>
+      </details>
+
+      <details class="trouble wc-panel">
+        <summary>Android cannot reach the host</summary>
+        <div class="trouble-body">
+          <ul>
+            <li>Allow the nearby devices permission when asked on Android 17.</li>
+            <li>Use the host's LAN IP in the app. Do not use <code>127.0.0.1</code> or <code>localhost</code>.</li>
+            <li>Connect the phone to the same Wi-Fi network as the host PC.</li>
+            <li>Press Test Connection and check the message, then Save and Sync.</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="trouble wc-panel">
+        <summary>Uploading existing app-data fails</summary>
+        <div class="trouble-body">
+          <p>Choose <code>app-data\companion-data.json</code>, not the whole folder. If the file is missing, open the old Supple Companion folder once with version 0.3.2 or newer so it creates the JSON file from older browser storage. Check that the host URL and token are entered and the host is running.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="repos" class="site-section" aria-labelledby="repos-h">
+    <div class="sec-head">
+      <h2 class="h-gold" id="repos-h">Repositories</h2>
+      <p>Source code, issues and release history.</p>
+    </div>
+    <div class="repo-grid">
+      <a class="repo-card wc-panel" href="https://github.com/dcamenzuli/SuppleCompanion">
+        <h3>SuppleCompanion</h3>
+        <p>Portable Windows app with local app-data storage.</p>
+        <span class="repo-link">Open repo →</span>
+      </a>
+      <a class="repo-card wc-panel" href="https://github.com/dcamenzuli/HostSuppleCompanion">
+        <h3>HostSuppleCompanion</h3>
+        <p>Windows host service, installer and Host_Checker.ps1.</p>
+        <span class="repo-link">Open repo →</span>
+      </a>
+      <a class="repo-card wc-panel" href="https://github.com/dcamenzuli/RemoteSuppleCompanion">
+        <h3>RemoteSuppleCompanion</h3>
+        <p>Windows and Android client with host sync and offline cache.</p>
+        <span class="repo-link">Open repo →</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Unofficial personal fan project. World of Warcraft and WoW: Forever names, icons and artwork belong to Blizzard Entertainment. Interface art from TheOrcDev/warcraftcn-ui (MIT).</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const repos = ["SuppleCompanion", "HostSuppleCompanion", "RemoteSuppleCompanion"];
+  repos.forEach(async function(name){
+    try {
+      const res = await fetch("https://api.github.com/repos/dcamenzuli/" + name + "/releases/latest", {
+        headers: { Accept: "application/vnd.github+json" }
+      });
+      if (!res.ok) return;
+      const release = await res.json();
+      if (release.tag_name) {
+        document.querySelectorAll('[data-repo-version="' + name + '"]').forEach(function(el){
+          el.textContent = release.tag_name;
+        });
+      }
+      const assets = Array.isArray(release.assets) ? release.assets : [];
+      document.querySelectorAll('[data-latest-asset="' + name + '"]').forEach(function(link){
+        const exact = link.dataset.assetName || "";
+        const prefix = link.dataset.assetPrefix || "";
+        const suffix = link.dataset.assetSuffix || "";
+        let asset = exact ? assets.find(function(item){ return item.name === exact; }) : null;
+        if (!asset && prefix) {
+          asset = assets.find(function(item){
+            return item.name.indexOf(prefix) === 0 && item.name.slice(-suffix.length) === suffix;
+          });
+        }
+        if (asset && asset.browser_download_url) link.href = asset.browser_download_url;
+      });
+    } catch (err) {
+      /* Static links remain in place. */
+    }
+  });
+})();
+</script>
+</body>
+</html>
